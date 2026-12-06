@@ -92,11 +92,84 @@ profile picture, display name, headline, and bio.
 
 <!-- Screenshot placeholder: The generated public profile link card with the preview area and copy icon. -->
 
+## View and download your teacher profile QR code
+
+After you complete and publish your profile, you can download a QR code that
+opens your public teacher profile.
+
+1. Open **Settings** and select **Profile**.
+2. Complete your teacher profile.
+3. If the profile is not already published, select **Save and Publish**.
+4. Select **View QR Code**.
+5. The **QR Code** page opens.
+6. Select **Download QR Code** to save the QR image as a PNG file.
+
+The downloaded filename follows this format:
+
+`yarpad-{slug}-qr.png`
+
+**View QR Code** is available for a published profile only. For a Draft or
+Hidden profile, the button remains visible but disabled. Where this option is
+disabled, hover over or access the button to see:
+
+"Publish your profile before viewing its QR code."
+
+The QR Code page can be opened without signing in.
+
+### Use the QR code to share your profile
+
+You can use the downloaded QR image in your own materials, including:
+
+- Business cards
+- Printed flyers and posters
+- Social media posts
+- Teaching materials
+- Messages to prospective students
+
+These are examples of how you can use the image. Yarpad does not provide
+built-in native sharing, email delivery, branded cards, or printing
+features.
+
+## QR code availability
+
+| Profile state | **View QR Code** | Public profile |
+| --- | --- | --- |
+| Published | Available when the profile has a valid public link | Available |
+| Draft | Visible but disabled | Unavailable |
+| Hidden | Visible but disabled | Unavailable |
+
+For a Published profile, **View QR Code** opens the QR page. The QR page can
+then be downloaded and viewed without signing in.
+
+For a Draft or Hidden profile, publish the profile first. The exact tooltip is
+"Publish your profile before viewing its QR code."
+
+## Reuse your QR code
+
+If you edit the display name, headline, or bio in an already published
+profile, the existing public profile URL stays the same. Previously downloaded
+and printed QR codes remain reusable, so you do not need to download or print
+a new QR code after ordinary profile updates.
+
+Hiding a profile makes its public destination unavailable. Yarpad does not
+delete or remotely revoke previously downloaded or printed QR images.
+Publishing the same profile again makes the existing QR code usable again.
+
 ## Let students register through your profile
 
-Publish your profile and share its public link with students. A student who
-opens the public profile can select **Register for class** to begin student
-registration with you.
+Publish your profile and share its public link or downloaded QR image with
+students. A student can scan the QR code with a phone camera or a compatible
+QR scanner. The scan opens the teacher's public profile, where the student can
+view the profile information.
+
+Scanning the QR code does not directly open the student registration form. A
+student on the public profile can select **Register for class** when that
+option is available. The student then completes the existing student
+registration and account activation process described in [Register as a
+Student](../../student/register-as-student.md).
+
+For other ways to add or enroll a student, see [How to Add a Student to
+Yarpad](add-student.md).
 
 <!-- Screenshot placeholder: The public teacher profile showing the Register for class button. -->
 
@@ -135,6 +208,33 @@ than 5 MB. Select a non-empty image, crop it, and select **Upload** again.
 Select **Save** after completing the required fields. The link is generated
 after the first successful save. If it still does not appear, reload the
 Teacher profile page and try saving again.
+
+### View QR Code is disabled
+
+Check whether the profile is Published. Complete the required fields and
+select **Save and Publish** if the profile is still a Draft or has been
+Hidden.
+
+### QR code unavailable
+
+Check that the profile is Published. Reload or reopen the **QR Code** page, or
+publish the profile again if necessary. Contact Yarpad support if the issue
+continues.
+
+### Download does not complete
+
+Check your browser's download permissions and download history. Then select
+**Download QR Code** again.
+
+The message "QR download initiated. File completion may depend on your
+browser." confirms that the download was initiated. It does not confirm that
+the file completed successfully.
+
+### Students cannot open the scanned profile
+
+Check whether the profile is Published and verify that the public profile link
+works. Try scanning the downloaded QR image again. If the QR page or public
+profile remains unavailable, contact Yarpad support.
 
 ### The profile is not publicly visible
 
